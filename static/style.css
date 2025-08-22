@@ -1,0 +1,269 @@
+.topHeader {
+    background-image: linear-gradient(to bottom, lightblue, white);
+    padding: 20px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 24px;
+    width:100%;
+}
+
+.textDiv {
+    background-color: lightblue;
+    border-radius: 40px;
+    border-top-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    box-shadow: #dbceeb 0px 0px 30px;
+
+    padding: 20px;
+    margin: 200px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.textDiv:hover{
+    animation: pulse 0.5s ;
+}
+
+.experienceDiv {
+    background-color: #e6bbad;
+    border-radius: 40px;
+    border-top-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    box-shadow: #dbceeb 0px 0px 30px;
+    
+    padding: 15px;
+    margin: 200px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    align-items: center;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.experienceDiv:hover{
+    animation: pulse 0.5s ;
+}
+
+.toolsetDir {
+    padding: 15px;
+    margin: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    align-items: center;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+
+    background-color: #dbceeb;
+    border-radius: 40px;
+}
+.toolsetDir:hover{
+    animation: pulse 0.5s ;
+}
+
+.toolsetDir p {
+    margin: 50px 50px;
+    text-align: center;
+}
+
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.topHeader h1 {
+    color: darkblue;
+    animation: colorChange 5s infinite alternate-reverse;
+}
+
+.portrait {
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0.2);
+}
+
+@keyframes colorChange {
+    0% { color: #2c778f; }
+    25% { color: #1e5262; }
+    50% { color: #153944; }
+    75% { color: #0c2026; }
+    100% { color: #020708; }
+
+}
+
+
+.projectCard {
+    background-color: salmon;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    font-size: 20px;
+    font-family: monospace;
+    text-align: center;
+}
+.projectCard ul {
+    list-style-type: square;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+/*this is for gradio-apps*/
+gradio-app {
+    background-color: salmon;
+    font-family: monospace;
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gradio-container {
+    background-color: salmon; /* Soft blue page background */
+    padding: 20px;
+}
+
+div.main.svelte-wpkpf6 {
+    background-color: salmon; /* Soft blue main background */
+    padding: 20px;
+    border-width: 0px;
+}
+div.gradio-container.gradio-container-5-0-1.svelte-wpkpf6.embed-container
+{
+    border-width: 0px;
+}
+/* Inner box (your soft pink background) */
+.wrap {
+    background-color: #fff5f5; /* Light blush pink */
+    border-radius: 20px;
+    padding: 30px;
+    border: none !important;
+}
+
+/* Optional: Hide footer */
+footer {
+    display: none !important;
+}
+
+.titleClass {
+    font-family: monospace;
+    font-size: 30px;
+    color: #2c778f; /* Dark blue */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #040404; /* Dark blue */
+    margin: 20px 0;
+    width: 75%;
+    margin: 20px auto;
+}
+
+.linksDiv {
+    background-color: #e6bbad; /* Light pink */
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: monospace;
+    font-size: 20px;
+}
+
+.linksDiv a {
+    color: #2c778f; /* Dark blue */
+    text-decoration: none;
+}
+
+.linksDiv p {
+    margin: 10px 0;
+    text-align: center;
+    color: black;
+}
+
+.linksDiv ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.linksDiv:hover {
+    animation: pulse 0.5s;
+}
+
+.chatMessageDiv {
+    font-family: monospace;
+    font-size: 20px;
+}
+
+.chatBox form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+.chatBox input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+.chatBox button {
+    padding: 10px 20px;
+    background-color: #2c778f; /* Dark blue */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.chatBox button:hover {
+    background-color: #1e5262; /* Darker blue on hover */
+}
+
+.chatBotHeader {
+    /*inherits from topHeader*/
+    background-image: linear-gradient(to bottom, lightblue, white);
+    padding: 20px;
+    text-align: center;
+    font-family: monospace;
+    font-size: 24px;
+    width: 100%;  
+    text-shadow: 2px 2px 4px aquamarine;
+}
+
+
+.chatButton {
+    background-color: #2c778f; /* Dark blue */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: monospace;
+    font-size: 20px;
+}
+.chatButton:hover {
+    background-color: #1e5262; /* Darker blue on hover */
+    animation: pulse 0.5s;
+}

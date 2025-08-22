@@ -1,0 +1,120 @@
+{% extends 'template.html' %} {% block title %} My Projects{% endblock %} {%
+block body %}
+
+
+<div class="topHeader">
+  <h1>Advaith "Ad" Subramanian Sahasranamam</h1>
+  <p>AI Developer | Python Programmer | Software Engineer</p>
+</div>
+
+<div class="textDiv">
+  <h2 class="title">👋 Welcome to My Portfolio</h2>
+
+  <img src="static/imgs/AdPortrait.png" alt="Advaith's Portrait" class="portrait" />
+
+  <p>
+    Hi, I’m <strong>Advaith</strong>—a recent <strong>Computer Science graduate (Cum Laude)</strong> from the University of South Florida, Tampa (Go bulls!), with a passion for <strong>AI, machine learning, and software development</strong>.
+  </p>
+
+  <p>
+    I’m driven by curiosity and the desire to build technology that <em>solves real problems and makes a difference</em>. With a solid foundation in <strong>Python programming</strong>, I’ve worked on projects spanning <strong>AI chatbots, automation tools, and machine learning models</strong>; always focusing on creativity, innovation, and impact.
+  </p>
+
+  <p>
+    I’m eager to apply my skills in a <strong>collaborative, forward-thinking environment</strong> where I can continue to grow while contributing to meaningful projects. If you’re working on something exciting or have an opportunity in <strong>AI, automation, or software development</strong>, I’d love to connect!
+  </p>
+  <button onclick="window.location.href='/chat'" class="chatButton">Chat with AdBot to know more about me!</button>
+</div>
+
+<div class="experienceDiv">
+    <h2>🎓 Education and Experience 👨🏽‍💻</h2>
+    <p>
+        <h3>Education:</h3><br />
+        University of South Florida, Tampa<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* Bachelor of Science in Computer Science, Cum Laude<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* Relevant Coursework: Data Structures, Algorithms, Artificial Intelligence, Database Design<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* GPA: 3.68/4.0<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* Awards: Dean's List (Fall'23, Spr'2024)<br />
+        <br />
+        <h3>Experience:</h3><br />
+        - Teaching Assistant for Analysis of Algorithms<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* Diligently analysed asymptotic performance of student's code submissions<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;* Assisted students in understanding algorithmic paradigms and data structure choices<br />
+        <br />
+        - Summer Intern at Signal Integrity Solutions<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;* Developed and implemented an AI-based customer-facing chatbot<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;* Improved customer support efficiency by implementing sentiment-aware text generation<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;* Reduced human intervention in appointment scheduling<br />
+            <br />
+        - Summer Intern at Cognitive mobile Pvt Ltd<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;* Prototyped a portable 3-lead ECG monitoring device with Arduino<br />
+            &nbsp;&nbsp;&nbsp;&nbsp;* Fine-tuned a mental-health chatbot with OpenAI API<br />
+    </p>
+</div>
+
+<h2 class="titleClass">🛠️ Sample Projects</h2>
+<hr />
+
+<div class="projectCard">
+  <h2>Simple Mental Health Chatbot</h2>
+  <p>
+    DEMO ONLY: Not for real mental health support.<br />
+    This is a chatbot built with logistic regression.
+  </p>
+
+  <script
+    type="module"
+    src="https://gradio.s3-us-west-2.amazonaws.com/5.0.1/gradio.js"
+  ></script>
+
+  <gradio-app
+    src="https://adsah-simplementalhealthchatbot.hf.space"
+  ></gradio-app>
+
+  <strong>Categories it can handle:</strong>
+  <ul>
+    <br />
+    <li>Stress</li>
+    <li>Anxiety</li>
+    <li>Depression</li>
+    <li>Negative Thoughts</li>
+    <li>Suicide</li>
+  </ul>
+  <br />
+  <p style="font-family: 'Times New Roman', Times, serif; font-size: 20px">Powered by Gradio, Scikit-learn, NLTK</p>
+</div>
+
+<h2 class="titleClass">How I Can Help</h2>
+<hr />
+
+<div class="toolsetDir">
+    <strong>My Skillset:</strong>
+    <ul>
+    <li>Programming Languages: Python, JavaScript, C, C++, SQL</li>
+    <li>Web Development: HTML, CSS, Flask</li>
+    <li>Machine Learning: Scikit-learn, TensorFlow, Keras</li>
+    <li>Data Analysis: Pandas, NumPy, Matplotlib</li>
+    <li>Version Control: Git, GitHub</li>
+    </ul>
+
+    <p>I also have a sound knowledge of Data Structures and algorithms, combined with Database Design, Machine Learning, and Flask Webapp development.</p>
+</div>
+<div class="toolsetDir", style="background-color: aquamarine;">
+    <strong>How will I make an impact?</strong>
+    <p>I aim to leverage my skills to create innovative, efficient, and scalable AI software solutions.<br />With a strong foundation from my alma mater, I am committed to continuous learning and improvement in the rapidly changing landscape.</p>
+    <p>Whether you are looking for a dedicated and reliable team player, or a problem solver, I've got your back.<br /> I am excited to collaborate and contribute to your success! Just reach out to me and let me know how I can help your company. I have demonstrated ability to deliver results in technical projects, and I am eagerly looking forward to delivering impactful solutions, learning, and growing with your team.</p>
+</div>
+
+<h2 class="titleClass">My Links and Contact</h2>
+<hr />
+<div class="linksDiv">
+  <ul>
+    <li><a href="https://www.linkedin.com/in/adsahas">Add me on LinkedIn</a></li>
+    <li><a href="mailto:advaithsahas@gmail.com">Send me an Email</a></li>
+    <li><a href="https://github.com/AdSahas">Visit my GitHub</a></li>
+  </ul>
+<p><a href="/static/ASResume.pdf" download> <strong>Download my CV here.</strong></a><br /><br />
+If you have any questions or would like to discuss potential opportunities, feel free to reach out!</p>
+</div>
+
+{% endblock %}

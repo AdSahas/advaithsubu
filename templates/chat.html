@@ -1,0 +1,26 @@
+{% extends "template.html" %}
+{% block title %} Chat with AdBot {% endblock %}
+
+{% block body %}
+<div class="chatBotHeader">
+    <h1>Ask AdBot a question!</h1>
+    <strong>AdBot is trained on Advaith's CV. It can make mistakes!</strong>
+</div>
+
+<div class="projectCard">
+    <div class="chatBox">
+        <div class="chatMessageDiv">
+        {{ ai_response }}
+        </div>
+        <form method="POST" action="/chat">
+            <div id="chatMessages" class="chatMessages"></div>
+            <input type="text" id="msg" name="msg" placeholder="Type your message here..." />
+            <button type="submit" id="sendButton">Send</button>
+        </form>
+    </div>
+    <br>
+    <br>
+    <button onclick="window.location.href='/'" class="chatButton">Go back</button>
+</div>
+{% endblock %}
+        
